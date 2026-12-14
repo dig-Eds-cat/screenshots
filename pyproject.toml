@@ -3,10 +3,10 @@ name = "screenshots"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.12,<3.14"
+requires-python = ">=3.14"
 dependencies = [
     "pandas>=3.0.2",
     "pillow>=12.1.1",
-    "playwright>=1.57,<1.58",
+    "playwright>=1.66",
     "requests>=2.33.1",
 ]
