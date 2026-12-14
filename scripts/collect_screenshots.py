@@ -8,7 +8,7 @@ out_dir = "screenshots"
 os.makedirs(out_dir, exist_ok=True)
 
 df = pd.read_csv("https://raw.githubusercontent.com/dig-Eds-cat/digEds_cat/refs/heads/main/digEds_cat.csv")
-
+df.to_csv("foo.csv", index=False)
 MAX_TIMEOUT = 5000
 INGORE_EXISTING = True
 
@@ -17,6 +17,7 @@ failed = []
 
 for i, row in df.iterrows():
     if row["Current availability"] == "yes":
+        print(row["Edition name"])
         url = row["URL"]
         name = f'{row["id"]}.webp'
         f_name = os.path.join(out_dir, name)
