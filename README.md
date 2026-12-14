@@ -12,4 +12,4 @@ uv sync
 uv run python -m playwright install
 ```
 
-`uvx run playwright install`
+`uvx playwright install`
