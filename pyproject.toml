@@ -10,3 +10,8 @@ dependencies = [
     "playwright>=1.66",
     "requests>=2.33.1",
 ]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.7",
+]
